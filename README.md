@@ -1,3 +1,72 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# Stable Diffusion WebUI Forge: 1-Click Install With RTX 5000 Support
+
+**Forge Web UI by lllyasviel with updated libraries from SECourses, a fix for black SD 1.5 images and installers for Windows, RunPod and Massed Compute.**
+
+<a href="https://www.patreon.com/posts/118442039"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="SD Forge Web UI 1-Click Installer With Sage Attention and xFormers"></a>
+<a href="https://furkangozukara.com/apps/sd-forge-web-ui-1-click-installer-with-sage-attention-and-xformers/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/@SECourses"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **This copy is made for SECourses Patreon members.** Get the 1-click installer, the files and every update from this Patreon post: **[SD Forge Web UI 1-Click Installer With Sage Attention and xFormers](https://www.patreon.com/posts/118442039)**
+>
+> Not a member, or have a question about the SECourses files? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [lllyasviel/stable-diffusion-webui-forge](https://github.com/lllyasviel/stable-diffusion-webui-forge)
+
+Stable Diffusion WebUI Forge is lllyasviel's platform built on the Automatic1111 interface, with better memory management and faster image generation for SD 1.5, SDXL and FLUX models.
+
+SECourses maintains this copy for its installer. The commits here update the pinned library versions, change the attention and memory code and fix SD 1.5 models that produced black images. The installer adds precompiled xFormers, Flash Attention and Sage Attention.
+
+For a new install, choose [Forge NEO](https://www.patreon.com/posts/138694680). It is the version of Forge that still gets new models and features, and SECourses has a maintained installer for it.
+
+## 📖 Guides on furkangozukara.com
+
+- [SD Forge Web UI 1-Click Installer With Sage Attention and xFormers](https://furkangozukara.com/apps/sd-forge-web-ui-1-click-installer-with-sage-attention-and-xformers/): SD Forge Web UI latest version with blazing fast pre-compiled Flash Attention, Sage Attention and xFormers; installers support RTX 5000 series and older GPUs.
+- [AI Image Generation and Editing Apps](https://furkangozukara.com/topics/ai-image/): Text-to-image and image editing apps and guides: Qwen Image, FLUX, HiDream, SANA, Forge, Automatic1111, InstantID, IC-Light, background removal and more.
+- [Best Local AI Image Model 2026: 6 Tested on Text, Edits and VRAM](https://furkangozukara.com/guides/best-local-ai-image-model/): Six open image models on 11 poster and photo-edit jobs: seconds, peaks, text errors, side-by-side outputs, a pick per GPU from 8 to 32 GB, free ComfyUI steps.
+- [SwarmUI vs ComfyUI: Which to Use and How to Run Them Together](https://furkangozukara.com/guides/swarmui-vs-comfyui/): SwarmUI generates through ComfyUI: same images, a 2% speed gap in our RTX 5090 test. Decision table, setup per install, shared models, multi-GPU, LAN sharing.
+- [FLUX AI Image Tutorials: FLUX Dev, Kontext, Krea, LoRA Training & Speed Tests](https://furkangozukara.com/playlists/flux-tutorials/): Everything about FLUX image models by Black Forest Labs: run FLUX Dev, FLUX Kontext and other FLUX models locally in ComfyUI and SwarmUI.
+
+## 🧩 Related SECourses apps and posts
+
+- **[Stable Diffusion WebUI Forge NEO: 1-Click Installer for Windows & Cloud](https://www.patreon.com/posts/138694680)**: Forge NEO is the up-to-date, maintained Forge Web UI; the installer sets it up with Torch 2.13.0, CUDA 13 and precompiled xFormers and Flash Attention. ([guide](https://furkangozukara.com/apps/stable-diffusion-webui-forge-neo-1-click-installer-for-windows-cloud/))
+- **[Stable Diffusion WebUI Forge Classic: 1-Click Maintained Automatic1111](https://www.patreon.com/posts/138680643)**: Forge Classic is the up-to-date, maintained Automatic1111 Web UI; its smart launcher adds GPU-specific optimization flags automatically. ([guide](https://furkangozukara.com/apps/stable-diffusion-webui-forge-classic-1-click-maintained-automatic1111/))
+- **[SwarmUI Auto Installer & Ultimate Image and Video Model Downloader](https://www.patreon.com/posts/114517862)**: SwarmUI auto installer with extensions plus a unified AI models downloader for SwarmUI, ComfyUI, Automatic1111 and Forge, with 105 ready SwarmUI presets. ([guide](https://furkangozukara.com/apps/swarmui-auto-installer-ultimate-image-and-video-model-downloader/))
+
+## ❓ Questions and answers
+
+**Where do I download the Forge Web UI 1-click installer?**
+
+The installer for this copy is in the [SD Forge Web UI post on Patreon](https://www.patreon.com/posts/118442039). The newer Forge NEO installer is in [this post](https://www.patreon.com/posts/138694680).
+
+**Does Forge work with RTX 5090 and other RTX 5000 cards?**
+
+Yes. The SECourses installers set up Torch and precompiled libraries that support the RTX 5000 series and older GPUs.
+
+**What is the difference between Forge and Forge NEO?**
+
+Forge is lllyasviel's original project. Forge NEO continues it with up-to-date libraries and regular maintenance.
+
+**How do I download models for Forge?**
+
+The SECourses model downloader in the [SwarmUI post](https://www.patreon.com/posts/114517862) can save models directly in the Forge folder layout.
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+## Original project README
+
+<!-- SECOURSES:END -->
+
 # Stable Diffusion WebUI Forge
 
 Stable Diffusion WebUI Forge is a platform on top of [Stable Diffusion WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui) (based on [Gradio](https://www.gradio.app/) <a href='https://github.com/gradio-app/gradio'><img src='https://img.shields.io/github/stars/gradio-app/gradio'></a>) to make development easier, optimize resource management, speed up inference, and study experimental features.
